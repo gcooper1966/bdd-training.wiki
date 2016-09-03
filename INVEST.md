@@ -1,0 +1,6 @@
+**I** - Independent: As far as possible each story should reduce dependencies on the delivery of other User Stories.  
+**N** - Negotiable: User Stories are not contracts of delivery, they are placeholders for conversations between business and technical stakeholders to determine the details of delivery when the User Story is important enough to actually build.  
+**V** - Valuable: A User Story should represent value to a user or purchaser, not to a developer or tester.  
+**E** - Estimable: A story should be understood by developers to the extent that they can estimate (guess) the relative size against other User Stories. If they can't, the story may be "too big" (break it down), the developers may not have the expertise (we need a spike), or the  there is too much ambiguity (clarify with the Product Owner).  
+**S** - Small: A User Story can, ideally, be delivered in a single iteration and preferably within a few days. If it can't, then break it down but avoid breaking it down into tiny pieces of data flowing through the system - this would not be valuable to an end user or purchaser.  
+**T** - Testable: A User Story must be able to be tested so that we know we have finished.  
